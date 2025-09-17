@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Hero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="m-0 p-0">
+
+  <!-- Hero Section -->
+  <section class="relative bg-gray-900">
+    <!-- Background Image -->
+    <div 
+      class="absolute inset-0 bg-cover bg-center" 
+      style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+      <div class="absolute inset-0 bg-black opacity-50"></div> <!-- Overlay -->
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 flex flex-col items-center justify-center text-center text-white min-h-screen px-4">
+      <!-- Heading -->
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 animate-fadeIn">
+        Welcome to Our Awesome Platform
+      </h1>
+      <!-- Subheading -->
+      <p class="text-lg md:text-2xl mb-8 animate-fadeIn delay-200">
+        We provide innovative solutions to boost your business.
+      </p>
+      <!-- Call-to-Action Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#get-started" 
+           class="bg-blue-600 hover:bg-blue-700 transition-colors text-white font-semibold px-6 py-3 rounded-lg shadow-lg transform hover:scale-105">
+          Get Started
+        </a>
+        <a href="#learn-more" 
+           class="bg-transparent border border-white hover:bg-white hover:text-gray-900 transition-all text-white font-semibold px-6 py-3 rounded-lg shadow-lg transform hover:scale-105">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Optional Tailwind Animations -->
+  <style>
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px);}
+      100% { opacity: 1; transform: translateY(0);}
+    }
+    .animate-fadeIn {
+      animation: fadeIn 1s ease forwards;
+    }
+    .animate-fadeIn.delay-200 {
+      animation-delay: 0.2s;
+    }
+  </style>
+
+</body>
+</html>
